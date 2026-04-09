@@ -43,16 +43,26 @@ Each stage has a **Gate** — a checklist that must pass before moving forward. 
 ### For Claude Code
 
 ```bash
-# Copy skills
+# 1. Clone the repo
+git clone https://github.com/Jzzwww/forge-skill.git
+cd forge-skill
+
+# 2. Copy skills
 cp -r skills/forge ~/.claude/skills/forge
 cp -r skills/forge-pre ~/.claude/skills/forge-pre
 cp -r skills/prd ~/.claude/skills/prd
 
-# Copy business config templates
+# 3. Copy business config templates
 mkdir -p ~/.claude/business/domains
 cp business/BUSINESS.example.md ~/.claude/business/BUSINESS.md
 cp business/prd-template.example.md ~/.claude/business/prd-template.md
 cp business/domains/GUIDE.md ~/.claude/business/domains/GUIDE.md
+```
+
+Or one-liner:
+
+```bash
+git clone https://github.com/Jzzwww/forge-skill.git && cd forge-skill && cp -r skills/forge skills/forge-pre skills/prd ~/.claude/skills/ && mkdir -p ~/.claude/business/domains && cp business/BUSINESS.example.md ~/.claude/business/BUSINESS.md && cp business/prd-template.example.md ~/.claude/business/prd-template.md && cp business/domains/GUIDE.md ~/.claude/business/domains/GUIDE.md
 ```
 
 ### For other AI coding agents
